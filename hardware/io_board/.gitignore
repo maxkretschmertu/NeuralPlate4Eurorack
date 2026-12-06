@@ -1,0 +1,8 @@
+build/
+tools/*.jar
+*.kicad_prl
+fp-info-cache
+*-backups/
+# build.sh output, the same files are in plateio_gerber.zip
+gerber/
+.DS_Store
