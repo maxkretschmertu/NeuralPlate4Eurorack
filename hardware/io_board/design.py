@@ -37,7 +37,7 @@ FP_HDR12 = ("Connector_PinHeader_2.54mm", "PinHeader_1x12_P2.54mm_Vertical")
 FP_HDR9 = ("Connector_PinHeader_2.54mm", "PinHeader_1x09_P2.54mm_Vertical")
 FP_HDR5 = ("Connector_PinHeader_2.54mm", "PinHeader_1x05_P2.54mm_Vertical")
 FP_PWR = ("Connector_IDC", "IDC-Header_2x05_P2.54mm_Vertical")
-FP_HOLE = ("MountingHole", "MountingHole_3.2mm_M3")
+FP_HOLE = ("MountingHole", "MountingHole_2.2mm_M2")
 FP_SEED = ("local", "DaisySeed_Socket")  # generated in build_pcb.py
 
 parts = []   # dicts: ref, value, fp, x, y, rot, pads {pad: net}, (optional) label
@@ -306,7 +306,7 @@ CP("47u", GND, "-12V", 61.0, 99.0)
 part("U", "DaisySeed", FP_SEED, SEED_X, SEED_Y, 0, {str(k): v for k, v in seed.items() if v},
      ref="U5")
 for i, (x, y) in enumerate(((3.2, 3.2), (W - 3.2, 3.2), (3.2, H - 3.2), (W - 3.2, H - 3.2))):
-    part("H", "M3", FP_HOLE, x, y, 0, {}, ref="H%d" % (i + 1))
+    part("H", "M2", FP_HOLE, x, y, 0, {}, ref="H%d" % (i + 1))
 
 labels.append(("PLATEBERT I/O", 68.8, 25.0, 1.1))   # in the gap left by the old CV 8 stage
 labels.append(("USB", 1.6, SEED_Y + SEED_ROW / 2, 1.0))

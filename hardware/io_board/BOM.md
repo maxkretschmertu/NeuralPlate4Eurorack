@@ -42,7 +42,7 @@ Alles THT (bedrahtet). Referenzen wie auf der Platine.
 | 4 | LED 3 mm + Fassung (Kunststoff/Metall) | Anode (langes Bein) an LED1–4, Kathode an GND; 330 Ω sind auf der Platine |
 | 1 | Bela Trill Square + Qwiic-Kabel | |
 | 1 | Eurorack-Flachbandkabel 10→16 polig | |
-| 4 | Abstandsbolzen M3 + Schrauben | Platinenbefestigung |
+| 4 | Abstandsbolzen M2 + Schrauben M2 | Platinenbefestigung (Bohrung 2,2 mm, 3,2 mm von den Kanten) |
 | 16 + | Litze, Buchsenleisten-Stecker 1×2 (optional) | Verbindung Platine ↔ Buchsen |
 
 Kurz: Widerstände 100k ×12, 33k ×12, 10k ×13, 22k ×4, 68k ×2, 1k ×14, 330 ×4, 4,7k ×2 · Kondensatoren 102 ×7, 103 ×11, 104 ×7, 105 ×3, 47 µF ×2.
